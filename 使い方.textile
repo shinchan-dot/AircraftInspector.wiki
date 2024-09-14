@@ -1,5 +1,5 @@
 *シーン配置*
-1. "Releases"からzipファイルをダウンロードする。(https://github.com/shinchan-dot/AircraftInspector/releases)
+1. "Releases":https://github.com/shinchan-dot/AircraftInspector/releases からzipファイルをダウンロードする。
 2. VCC (VRChat Creator Companion)で、Unity 2019 World Projectを新規作成する。（2022では試していません）
 3. 作成したプロジェクトのAssetsフォルダーに、zipファイル内のAircraftInspectorフォルダーをコピーする。
 4. シーンファイル(AircraftInspector.unity)を、UnityのHierarchyに配置する。
