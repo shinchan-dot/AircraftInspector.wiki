@@ -1,0 +1,32 @@
+*シーン配置*
+1. "Releases":https://github.com/shinchan-dot/AircraftInspector/releases からzipファイルをダウンロードする。
+2. VCC (VRChat Creator Companion)で、Unity 2019 World Projectを新規作成する。（2022では試していません）
+3. 作成したプロジェクトのAssetsフォルダーに、zipファイル内のAircraftInspectorフォルダーをコピーする。
+4. シーンファイル(AircraftInspector.unity)を、UnityのHierarchyに配置する。
+
+※ 上記zipファイルにSaccFlightAndVehiclesが含まれています。このSaccFlightAndVehiclesは下記のファイルが改変されています。
+SaccAirVehicle.cs
+SAV_Extensions\SAV_EffectsController.cs
+SAV_Extensions\SAV_HUDController.cs
+
+!https://github.com/user-attachments/assets/d51af5b4-94cc-4a8f-b70a-f42e579bd22f!
+
+*日本語フォント（値の説明）*
+1. Noto Sans Japaneseをダウンロードする。(https://fonts.google.com/noto/specimen/Noto+Sans+JP)
+2. NotoSansJP-Regular.ttfをプロジェクトに追加する。
+3. AircraftInspectorプレハブ内の、InspectorPanel/TooptipTextの、TextコンポーネントのFontに、NotoSansJP-Regular.ttfをセットする。
+
+!https://github.com/user-attachments/assets/c4fe0283-ca39-4c3f-a340-e4b69022bc4d!
+
+*日本語フォント（リスポーン地点後ろの説明）*
+1. NotoSansJP-Regular.ttfで、TextMeshPro用のフォントアセットを作る。(https://www.midnightunity.net/textmeshpro-japanese-font/ などを参考に)
+2. 作成したNotoSansJP-Regular SDF.assetを、Instruction/Canvas/Text(TMP)の、Font Assetにセットする。
+
+!https://github.com/user-attachments/assets/c9a577a2-b21a-4c46-a04b-1c803798481e!
+
+*機体追加*
+1. 機体をシーンに追加する。
+2. AircraftInspectorプレハブをシーンに追加する。
+3. 追加したAircraftInspectorの、InspectorPanelの、Aircraft Inspector (U# Script)コンポーネントのVehicleに、機体のSaccAirVehicleをセットする。
+
+!https://github.com/user-attachments/assets/c936f635-961b-4dfc-a444-7ef93ab94e6e!
